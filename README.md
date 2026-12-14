@@ -20,6 +20,7 @@ I work on HVAC optimization, building automation and decarbonization across the 
 ## Find me online
 
 - Website: [rez-babaei.github.io](https://rez-babaei.github.io/) · [About](https://rez-babaei.github.io/about.html) · [Publications](https://rez-babaei.github.io/publications.html)
+- Research: [Hydrogen](https://rez-babaei.github.io/hydrogen-research.html) · [Renewable microgrids](https://rez-babaei.github.io/renewable-microgrids-research.html) · [Solar PV tracking](https://rez-babaei.github.io/solar-pv-tracking-research.html) · [Maritime decarbonization](https://rez-babaei.github.io/maritime-decarbonization-research.html)
 - LinkedIn: [linkedin.com/in/rezbabaei](https://www.linkedin.com/in/rezbabaei/)
 - Google Scholar: [Reza Babaei](https://scholar.google.com/citations?user=Z_5roncAAAAJ&hl=en)
 - ResearchGate: [Reza-Babaei-13](https://www.researchgate.net/profile/Reza-Babaei-13)
