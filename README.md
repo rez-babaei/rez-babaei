@@ -17,6 +17,11 @@ I work on HVAC optimization, building automation and decarbonization across the 
 <img src="https://rez-babaei.github.io/reza-babaei-te-lab-furious-scribbler-2026.jpg" alt="Reza Babaei, T&amp;E Lab Furious Scribbler 2026 award, University of Windsor" width="220">
 </p>
 
+## Latest publications
+
+<!-- PUBS:START -->
+<!-- PUBS:END -->
+
 ## Find me online
 
 - Website: [rez-babaei.github.io](https://rez-babaei.github.io/) · [About](https://rez-babaei.github.io/about.html) · [Publications](https://rez-babaei.github.io/publications.html)
