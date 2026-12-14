@@ -24,7 +24,15 @@ for g in groups:
     venue = ((s.get("journal-title") or {}).get("value")) or ""
     items.append((y, m, title, venue, doi))
 
-items.sort(key=lambda t: (t[0], t[1]), reverse=True)
+items.sort(key=lambda t: (t[0], t[1], bool(t[4])), reverse=True)
+seen, uniq = set(), []
+for it in items:
+    k = re.sub(r"[^a-z0-9]", "", it[2].lower())
+    if k in seen:
+        continue
+    seen.add(k)
+    uniq.append(it)
+items = uniq
 lines = []
 for y, m, title, venue, doi in items[:N]:
     link = f"https://doi.org/{doi}" if doi else ""
