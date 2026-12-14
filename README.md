@@ -20,6 +20,16 @@ I work on HVAC optimization, building automation and decarbonization across the 
 ## Latest publications
 
 <!-- PUBS:START -->
+- [Fuel transition pathways: assessing hydrogen blending in canadian household natural gas supplies](https://doi.org/10.1016/j.fuel.2026.140617) — *Fuel* (2027)
+- [Integrating energy modeling and decision-making for development of sustainable off-grid education via renewable systems](https://doi.org/10.1016/j.jobe.2026.117572) — *Journal of Building Engineering* (2026)
+- [Photovoltaic tracking technologies for sustainable electrification: A techno-economic analysis on Western Pelee Island, Canada](https://doi.org/10.1177/0958305X251315398) — *Energy & Environment* (2026)
+- [Decarbonizing maritime logistics through hydrogen-powered container ships](https://doi.org/10.1016/j.ref.2026.100823) — *Renewable Energy Focus* (2026)
+- [Sustainable electrification and water desalination with distributed renewable energy sources](https://doi.org/10.1016/j.fraope.2025.100481) — *Franklin Open* (2026)
+- [Assessing the feasibility of electrifying container ships for sustainable maritime transport](https://doi.org/10.1016/j.nexres.2025.101249) — *Next Research* (2026)
+- [A Comprehensive Approach to Renewable Microgrid Planning: Energy Modeling, Optimization, and Verified Efficiency Measures](https://doi.org/10.2139/ssrn.6366625) (2026)
+- [A Comprehensive Approach to Renewable Microgrid Planning: Energy Modeling, Optimization, and Verified Efficiency Measures](https://doi.org/10.2139/ssrn.6579316) (2026)
+
+Full list: [rez-babaei.github.io/publications](https://rez-babaei.github.io/publications.html) · [Google Scholar](https://scholar.google.com/citations?user=Z_5roncAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-2974-0307)
 <!-- PUBS:END -->
 
 ## Find me online
