@@ -27,7 +27,7 @@ I work on HVAC optimization, building automation and decarbonization across the 
 - [Sustainable electrification and water desalination with distributed renewable energy sources](https://doi.org/10.1016/j.fraope.2025.100481) — *Franklin Open* (2026)
 - [Assessing the feasibility of electrifying container ships for sustainable maritime transport](https://doi.org/10.1016/j.nexres.2025.101249) — *Next Research* (2026)
 - [A Comprehensive Approach to Renewable Microgrid Planning: Energy Modeling, Optimization, and Verified Efficiency Measures](https://doi.org/10.2139/ssrn.6366625) (2026)
-- [A Comprehensive Approach to Renewable Microgrid Planning: Energy Modeling, Optimization, and Verified Efficiency Measures](https://doi.org/10.2139/ssrn.6579316) (2026)
+- [Small Modular Reactor Integration for Sustainable Greenhouse Energy: A Case Study of Sun Parlour Complex](https://doi.org/10.2139/ssrn.6993641) (2026)
 
 Full list: [rez-babaei.github.io/publications](https://rez-babaei.github.io/publications.html) · [Google Scholar](https://scholar.google.com/citations?user=Z_5roncAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0002-2974-0307)
 <!-- PUBS:END -->
